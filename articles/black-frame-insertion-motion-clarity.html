@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Black frame insertion (BFI) explained: persistence and motion blur | Ajay Sohal</title>
+  <meta name="description" content="Why two 60 Hz displays can look different in motion: sample-and-hold blur, persistence, and how black frame insertion (BFI) improves motion clarity.">
+  <meta name="author" content="Ajay Sohal">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://ajaysohal.com/articles/black-frame-insertion-motion-clarity.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Ajay Sohal">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="Black frame insertion (BFI) explained: persistence and motion blur | Ajay Sohal">
+  <meta property="og:description" content="Why two 60 Hz displays can look different in motion: sample-and-hold blur, persistence, and how black frame insertion (BFI) improves motion clarity.">
+  <meta property="og:url" content="https://ajaysohal.com/articles/black-frame-insertion-motion-clarity.html">
+  <meta property="og:image" content="https://ajaysohal.com/assets/og/black-frame-insertion-motion-clarity.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Black frame insertion (BFI) explained: persistence and motion blur | Ajay Sohal">
+  <meta property="article:author" content="https://ajaysohal.com/about.html">
+  <meta property="article:section" content="Display tech">
+  <meta property="article:published_time" content="2026-06-19">
+  <meta property="article:tag" content="black frame insertion">
+  <meta property="article:tag" content="BFI">
+  <meta property="article:tag" content="motion blur">
+  <meta property="article:tag" content="sample-and-hold">
+  <meta property="article:tag" content="persistence">
+  <meta property="article:tag" content="display technology">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Black frame insertion (BFI) explained: persistence and motion blur | Ajay Sohal">
+  <meta name="twitter:description" content="Why two 60 Hz displays can look different in motion: sample-and-hold blur, persistence, and how black frame insertion (BFI) improves motion clarity.">
+  <meta name="twitter:image" content="https://ajaysohal.com/assets/og/black-frame-insertion-motion-clarity.jpg">
+  <meta name="theme-color" content="#f3f3f1">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="48x48" href="../assets/images/favicon-48.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="../assets/images/favicon-96.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="../assets/images/favicon-192.png">
+  <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://ajaysohal.com/#person","name":"Ajay Sohal","alternateName":"AJ","givenName":"Ajay","familyName":"Sohal","url":"https://ajaysohal.com/","image":"https://ajaysohal.com/assets/images/portrait.jpg","jobTitle":"Senior Research Analyst","description":"Ajay Sohal (AJ) is a patent analyst and Senior Research Analyst at Copperpod IP. He builds infringement and SEP claim charts, reviews source code in active patent litigation and analyses standard-essential patents across 3GPP, Qi and HEVC.","worksFor":{"@type":"Organization","name":"Copperpod IP"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Panjab University"}],"hasOccupation":{"@type":"Occupation","name":"Patent analyst","skills":"Claim charts, source code review, SEP analysis, prior art search, validity and invalidity, freedom to operate, patent landscapes, litigation support"},"knowsAbout":["Patent analysis","Patent infringement","Claim charts","Source code review","Standard-essential patents","3GPP","Qi wireless charging","HEVC","Prior art search","Patent validity","Freedom to operate","Patent landscapes","Patent litigation support","Embedded systems","Signal processing"],"hasCredential":[{"@type":"EducationalOccupationalCredential","name":"General Course on Intellectual Property (DL-101)","recognizedBy":{"@type":"Organization","name":"WIPO Academy"}},{"@type":"EducationalOccupationalCredential","name":"IP Awareness and Training Programme","recognizedBy":{"@type":"Organization","name":"NIPAM, Intellectual Property Office India"}}],"sameAs":["https://www.linkedin.com/in/ajaysohal","https://medium.com/@ajaesohal"]},{"@type":"WebSite","@id":"https://ajaysohal.com/#website","url":"https://ajaysohal.com/","name":"Ajay Sohal","description":"Patent analysis, standards and engineering, by Ajay Sohal.","inLanguage":"en-GB","publisher":{"@id":"https://ajaysohal.com/#person"}},{"@type":"BlogPosting","@id":"https://ajaysohal.com/articles/black-frame-insertion-motion-clarity.html#article","headline":"Artificial motion clarity: black frame insertion (BFI)","alternativeHeadline":"Black frame insertion (BFI) explained: persistence and motion blur","description":"Why two 60 Hz displays can look different in motion: sample-and-hold blur, persistence, and how black frame insertion (BFI) improves motion clarity.","url":"https://ajaysohal.com/articles/black-frame-insertion-motion-clarity.html","mainEntityOfPage":"https://ajaysohal.com/articles/black-frame-insertion-motion-clarity.html","image":["https://ajaysohal.com/assets/og/black-frame-insertion-motion-clarity.jpg","https://ajaysohal.com/assets/images/photos/spectrum-display.jpg"],"inLanguage":"en-GB","author":{"@id":"https://ajaysohal.com/#person","@type":"Person","name":"Ajay Sohal","url":"https://ajaysohal.com/about.html"},"publisher":{"@id":"https://ajaysohal.com/#person"},"isPartOf":{"@id":"https://ajaysohal.com/articles/#blog"},"articleSection":"Display tech","keywords":"black frame insertion, BFI, motion blur, sample-and-hold, persistence, display technology","wordCount":1601,"abstract":"Why two 60 Hz displays can look completely different in motion, and what persistence has to do with it.","datePublished":"2026-06-19","dateModified":"2026-06-19","sameAs":"https://medium.com/@ajaesohal/artificial-motion-clarity-black-frame-insertion-bfi-aef4db0dea5a"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ajaysohal.com/"},{"@type":"ListItem","position":2,"name":"Writing","item":"https://ajaysohal.com/articles/index.html"},{"@type":"ListItem","position":3,"name":"Black frame insertion","item":"https://ajaysohal.com/articles/black-frame-insertion-motion-clarity.html"}]}]}</script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="hd">
+    <div class="wrap hd__in">
+      <a class="logo" href="../index.html" aria-label="Ajay Sohal, home"><span>AJ</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Main"><a href="../work.html">Work</a><a href="../about.html">About</a><a href="../articles/index.html" aria-current="page">Writing</a><a href="../index.html#contact">Contact</a></nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span aria-hidden="true">/</span><a href="index.html">Writing</a><span aria-hidden="true">/</span><span aria-current="page">Black frame insertion</span></nav>
+    <article class="post">
+      <header class="post__head">
+        <p class="post__meta">Display tech · <time datetime="2026-06-19">19 Jun 2026</time> · 9 min read</p>
+        <h1>Artificial motion clarity: black frame insertion (BFI)</h1>
+        <p class="post__dek">Why two 60 Hz displays can look completely different in motion, and what persistence has to do with it.</p>
+        <p class="byline"><img src="../assets/images/portrait.jpg" alt="" width="44" height="44" loading="lazy"><span>By <a href="../about.html" rel="author">Ajay Sohal</a><br>Senior Research Analyst, Copperpod IP</span></p>
+      </header>
+      <figure class="post__hero"><img src="../assets/images/photos/spectrum-display.jpg" alt="A colour curve on a display, shown in close-up" decoding="async"></figure>
+      <aside class="tldr" aria-label="Summary"><p class="tldr__k">In short</p><p>Why two 60 Hz displays can look completely different in motion, and what persistence has to do with it.</p></aside>
+      <div class="prose post__body">
+        <p>Why Two 60 Hz Displays Can Look Completely Different in Motion.</p>
+        <p>A display running at 60 Hz and another running at 60 Hz can produce noticeably different motion quality. This often surprises people because refresh rate is commonly treated as the primary measure of smoothness. Yet two displays refreshing at exactly the same frequency can exhibit very different levels of motion blur.</p>
+        <figure><img decoding="async" src="https://cdn-images-1.medium.com/max/800/1*XBv3yYoN4E0zYni5jOwARQ.png" alt="Two displays at the same refresh rate showing different amounts of motion blur" loading="lazy"></figure>
+        <p>The reason is that refresh rate alone does not determine motion clarity. To understand why, it is necessary to look at how displays present images over time and how the human visual system perceives moving objects.</p>
+        <p>Motion blur is usually associated with cameras, optics, or low-quality video. In modern displays, however, much of the blur people see during motion is not actually present in the image itself. Individual frames can be perfectly sharp. The blur emerges during the interaction between the display and the viewer’s eyes.</p>
+        <blockquote><p>Two displays can show the same frames at the same speed and still tell a different story in motion.</p></blockquote>
+        <p>When a moving object crosses the screen, the eyes naturally track that object. Instead of remaining fixed in one position, the eyes smoothly follow its movement. The display, meanwhile, presents a sequence of discrete frames. What happens between those frames depends on the display technology.</p>
+        <figure><img decoding="async" src="https://cdn-images-1.medium.com/max/800/1*ew-T0LJ2zGbWVyuKaXoifA.png" alt="How the eye tracks a moving object across discrete display frames" loading="lazy"></figure>
+        <p>Most modern LCD and OLED panels operate using a method known as sample-and-hold. In a sample-and-hold display, each frame remains visible continuously until the next frame arrives. A 60 Hz display refreshes every 16.7 milliseconds, meaning each frame is held on screen for the entire 16.7 ms interval.</p>
+        <p>At first glance, this seems reasonable. The display receives a frame and keeps showing it until a new one becomes available. The problem appears when the eyes begin tracking motion.</p>
+        <p>Suppose a moving object travels across the screen while the display is holding a frame. The eyes continue following the object’s motion smoothly. However, the displayed image remains stationary for the duration of that frame. As a result, the image sweeps across the retina while the eyes are moving.</p>
+        <p>The visual system effectively integrates this information over time. Instead of perceiving a perfectly sharp moving object, the brain combines multiple retinal positions into a single perception. The result is motion blur.</p>
+        <p>Importantly, the blur is not contained within any individual frame. If the video is paused, each frame may appear perfectly crisp. The blur only emerges while motion is being viewed and tracked by the eyes.</p>
+        <p>This phenomenon is often described in terms of display persistence. Persistence refers to how long an image remains visible before disappearing. In a sample-and-hold display, persistence is effectively equal to the frame duration because the image stays illuminated throughout the entire refresh interval.</p>
+        <p>Higher persistence generally produces more motion blur. Lower persistence generally produces less.</p>
+        <p>This relationship helps explain why increasing refresh rate improves motion clarity. When refresh rate rises, frame duration becomes shorter.</p>
+        <blockquote><p>A 60 Hz display holds each frame for approximately 16.7 milliseconds.</p></blockquote>
+        <blockquote><p>A 120 Hz display holds each frame for approximately 8.3 milliseconds.</p></blockquote>
+        <blockquote><p>A 240 Hz display holds each frame for approximately 4.2 milliseconds.</p></blockquote>
+        <p>As frame duration decreases, persistence decreases as well. Since the eyes spend less time tracking a stationary image, perceived motion blur is reduced.</p>
+        <p>This is one reason high-refresh-rate displays often look clearer during motion than lower-refresh-rate displays. The improvement is real and measurable.</p>
+        <p>However, increasing refresh rate does not completely eliminate the underlying issue. Even at 120 Hz or 240 Hz, frames are still being held on screen for a finite amount of time. The sample-and-hold behavior remains. Motion blur becomes smaller, but it does not disappear entirely.</p>
+        <p>This distinction is important because it reveals that refresh rate and motion clarity are related but not identical concepts. Refresh rate determines how often new images arrive. Persistence determines how long each image remains visible. Both influence motion quality.</p>
+        <p>Once persistence is recognized as the root of the problem, a different solution becomes possible.</p>
+        <p>Instead of continuously displaying each frame until the next one arrives, the display can deliberately shorten the visible period of each frame. This is the idea behind Black Frame Insertion, commonly abbreviated as BFI.</p>
+        <p>Black Frame Insertion works by placing a dark interval between successive frames. A frame appears briefly, the screen goes dark, the next frame appears, and the process repeats continuously. The transitions occur so quickly that viewers generally perceive a stable image rather than a sequence of flashes.</p>
+        <figure><img decoding="async" src="https://cdn-images-1.medium.com/max/800/1*xm96AZw1MZ46NCxX6-mlMg.png" alt="Black frame insertion: each frame is followed by a short dark interval" loading="lazy"></figure>
+        <p>The key effect is that the image is no longer visible for the entire refresh cycle. Even though the display may still operate at the same refresh rate, the visible duration of each frame is reduced.</p>
+        <p>Consider a simplified example. On a conventional 60 Hz sample-and-hold display, each frame may remain visible for nearly the full 16.7 milliseconds. With Black Frame Insertion, the image might be shown for only a portion of that interval before the display turns dark. The effective persistence becomes much shorter.</p>
+        <p>The reduction in persistence means the eyes spend less time tracking a stationary image. As a result, the amount of retinal smearing decreases and moving objects appear sharper.</p>
+        <p>What viewers often notice is not an increase in detail, but an increase in motion definition. Fast-moving objects retain clearer edges. Fine textures remain easier to distinguish during movement. Scrolling text becomes more legible. Motion appears more precise because less blur is generated by the display’s temporal behavior.</p>
+        <p>The principle is not new.</p>
+        <p>Cathode Ray Tube (CRT) displays naturally exhibited low persistence. When an electron beam excited the phosphor coating on the screen, the phosphor emitted light briefly and then rapidly faded. Each image existed only for a short moment before disappearing. The screen was effectively dark for much of the refresh cycle.</p>
+        <p>Because of this behavior, CRTs often delivered exceptional motion clarity despite operating at refresh rates that would seem modest by modern standards.</p>
+        <p>Black Frame Insertion attempts to recreate this low-persistence characteristic on technologies that are inherently sample-and-hold.</p>
+        <p>The technique is effective, but it comes with significant trade-offs.</p>
+        <p>The most obvious drawback is brightness. Whenever the screen spends part of its time displaying black, it emits less light overall. Unless brightness is increased during the visible portion of the cycle, the image becomes dimmer.</p>
+        <p>Another limitation is flicker. As persistence is reduced, the transitions between bright and dark states become more pronounced. Some viewers are sensitive to this flickering effect, particularly at lower refresh rates. What appears comfortable to one person may be distracting or fatiguing to another.</p>
+        <p>Power consumption and thermal constraints can also become factors because displays often need to drive pixels or backlights harder to compensate for lost brightness.</p>
+        <p>These compromises help explain why Black Frame Insertion never became the universal solution to motion blur.</p>
+        <p>The display industry largely pursued higher refresh rates instead. Increasing refresh rate improves motion clarity while avoiding many of BFI’s drawbacks. A 120 Hz, 144 Hz, or 240 Hz display can reduce persistence naturally through shorter frame durations without introducing large dark intervals or visible flicker.</p>
+        <p>Modern displays often combine multiple techniques. Some LCDs use backlight strobing, where the panel remains active but the backlight flashes briefly. This creates a low-persistence effect similar to Black Frame Insertion while preserving certain implementation advantages. Other systems rely on frame interpolation, generating additional intermediate frames to increase motion smoothness, though this approach introduces its own artifacts and does not directly address persistence in the same way.</p>
+        <p>The importance of low persistence becomes even more apparent in virtual and augmented reality systems.</p>
+        <p>In a headset, the display occupies most of the user’s field of view while the head is constantly moving. If an image remains visible for too long after head movement begins, the visual scene appears to lag behind physical motion. The eyes receive information that does not perfectly align with signals coming from the vestibular system, the sensory system responsible for detecting balance and movement.</p>
+        <p>This mismatch contributes to discomfort and motion sickness.</p>
+        <p>For this reason, modern VR systems place enormous emphasis on low-persistence display operation. Rather than displaying each frame continuously, the image is flashed briefly and then removed before the next update. This minimizes motion smear and helps virtual objects remain visually anchored to the world as the user moves.</p>
+        <p>In this context, low persistence is not merely an image-quality enhancement. It is a fundamental requirement for comfort and spatial stability.</p>
+        <p>Understanding Black Frame Insertion ultimately requires separating several concepts that are often treated as interchangeable. Refresh rate determines how frequently new frames are delivered. Persistence determines how long each frame remains visible. Motion clarity depends heavily on persistence because the eyes continuously track moving objects.</p>
+        <p>A display can have a high refresh rate and still exhibit some motion blur if frames remain visible for too long. Conversely, a display can achieve remarkably clear motion by reducing persistence, even without dramatically increasing refresh rate.</p>
+        <figure><img decoding="async" src="https://cdn-images-1.medium.com/max/800/1*9Bv97gXhie7tbJSFsBA-Ng.png" alt="Persistence versus refresh rate: shorter visible frames give clearer motion" loading="lazy"></figure>
+        <p>Black Frame Insertion addresses motion blur by shortening the visible lifetime of each frame. It does not create additional detail, increase frame rate, or generate new information. Instead, it changes the temporal behavior of the display so that the eyes accumulate less blur while tracking motion.</p>
+        <p><em>Once this distinction becomes clear, the relationship between refresh rate, persistence, motion clarity, and Black Frame Insertion becomes easier to understand. Refresh rate determines when images arrive. Persistence determines how long they stay. Motion clarity emerges from the interaction between those two factors and the way human vision processes movement. Black Frame Insertion is one method of reducing persistence, and its effectiveness comes from addressing the root cause of sample-and-hold motion blur rather than merely increasing the number of frames on screen.</em></p>
+      </div>
+      <footer class="post__end">
+        <div class="author">
+          <img src="../assets/images/portrait.jpg" alt="Ajay Sohal" width="72" height="72" loading="lazy">
+          <div><p class="author__k">About the author</p><p>Ajay Sohal is a patent analyst and Senior Research Analyst at Copperpod IP, where he builds claim charts, reviews source code and analyses standard-essential patents across 3GPP, Qi and HEVC. He trained as an electronics engineer and co-authored <cite>3GPP Through The Ages</cite>.</p>
+          <p class="author__l"><a href="../about.html">More about AJ</a><a href="https://www.linkedin.com/in/ajaysohal" target="_blank" rel="me noopener">LinkedIn</a><a href="../index.html#contact" data-email data-subject="Artificial motion clarity: black frame insertion (BFI)">Email me about this</a></p></div>
+        </div>
+        <p class="post__orig">Originally published on <a href="https://medium.com/@ajaesohal/artificial-motion-clarity-black-frame-insertion-bfi-aef4db0dea5a" target="_blank" rel="noopener">Medium</a>.</p>
+      </footer>
+    </article>
+    <section class="sec sec--tight" data-posts-section aria-labelledby="next-title">
+      <div class="sh"><h2 id="next-title">Read next</h2><a class="sh__more" href="index.html">All writing</a></div>
+      <ul class="rows" data-posts="next" data-base="" data-exclude="black-frame-insertion-motion-clarity" data-limit="2">
+        <li class="row"><a href="one-word-through.html"><span class="row__d"><time datetime="2026-11-14">14 Nov 2026</time></span><span class="row__t">It looked like a match. One word said otherwise.</span><span class="row__c">Claim reading · 2 min</span></a></li>
+        <li class="row"><a href="how-usb-works.html"><span class="row__d"><time datetime="2026-07-27">27 Jul 2026</time></span><span class="row__t">How USB works: one cable, two jobs, and what is USB-IF?</span><span class="row__c">Standards · 8 min</span></a></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="ft">
+    <div class="wrap ft__in">
+      <p>© 2026 Ajay Sohal · Patent analyst</p>
+      <nav aria-label="Elsewhere">
+        <a href="../index.html#contact" data-email>Email</a>
+        <a href="https://www.linkedin.com/in/ajaysohal" rel="me noopener" target="_blank">LinkedIn</a>
+        <a href="https://medium.com/@ajaesohal" rel="me noopener" target="_blank">Medium</a>
+        <a href="#top">Back to top</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="../js/posts.js" defer></script>
+  <script src="../js/main.js" defer></script>
+</body>
+</html>

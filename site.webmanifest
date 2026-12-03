@@ -1,0 +1,21 @@
+{
+  "name": "Ajay Sohal",
+  "short_name": "AJ",
+  "description": "Ajay Sohal (AJ) is a patent analyst and Senior Research Analyst at Copperpod IP. He builds infringement and SEP claim charts, reviews source code in active patent litigation and analyses standard-essential patents across 3GPP, Qi and HEVC.",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#f3f3f1",
+  "theme_color": "#f3f3f1",
+  "icons": [
+    {
+      "src": "assets/images/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/images/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

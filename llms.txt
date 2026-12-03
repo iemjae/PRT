@@ -1,0 +1,44 @@
+# Ajay Sohal
+
+> Ajay Sohal (AJ) is a patent analyst and Senior Research Analyst at Copperpod IP. He builds infringement and SEP claim charts, reviews source code in active patent litigation and analyses standard-essential patents across 3GPP, Qi and HEVC. He trained as an electronics engineer, co-authored "3GPP Through The Ages: A Guidebook", and writes about patents, wireless standards and the engineering underneath.
+
+## Key facts
+
+- Name: Ajay Sohal (goes by AJ)
+- Role: Senior Research Analyst at Copperpod IP (since July 2023); patent analyst
+- Work: infringement and SEP claim charts (1,000+ built, about 67% used in litigation); source code review for plaintiffs in active patent litigation (smartphone imaging, telecom backhaul); standard-essential patent analysis across 3GPP, Qi and HEVC; prior art, validity and invalidity; freedom to operate; patent landscapes; continuation claim drafting (client patent granted); litigation support (motion-to-dismiss responses, damages calculations); 500+ portfolios screened for licensing, typically 10+ likely licensees each
+- Sectors: telecom, IoT, AR/VR, smartphones, medical devices, automotive
+- Engineering background: Diploma (Hons.) in Electrical Engineering; B.E. in Electronics and Communication Engineering, Panjab University; embedded systems engineer at CSIR-CSIO (real-time methane detection with TDLAS: 75% noise reduction, about 90% accuracy)
+- Publication: co-author of "3GPP Through The Ages: A Guidebook" (https://www.amazon.com/3GPP-Through-Ages-Rahul-Vijh-ebook/dp/B0G67CX9LN/)
+- Training: WIPO Academy General Course on IP (DL-101), 2026; NIPAM IP Awareness and Training Programme, IP Office India, 2026
+- Tools: USPTO, WIPO, Espacenet, Derwent, PatBase, Questel; C, Python, MATLAB, SQL, Bash, Git, Linux
+- Currently open to conversations about technology, innovation and intellectual property
+- Contact: the form at https://ajaysohal.com/#contact · LinkedIn https://www.linkedin.com/in/ajaysohal · 30-minute call https://calendly.com/ajaesohal/connect-with-me
+
+## Pages
+
+- [Home](https://ajaysohal.com/): who Ajay Sohal is, selected work, record and contact
+- [Work](https://ajaysohal.com/work.html): anonymised case studies (source code review, infringement and validity, litigation evidence, claim reading, continuation claims, landscapes), the questions he answers, toolkit, the book, engineering projects
+- [About](https://ajaysohal.com/about.html): background, career path, training and frequently asked questions
+- [Writing](https://ajaysohal.com/articles/index.html): all articles
+
+## Writing
+
+- [It looked like a match. One word said otherwise.](https://ajaysohal.com/articles/one-word-through.html): On a quick read, every element was there. Then we read the requirement out loud, and one small word changed the answer.
+- [How USB works: one cable, two jobs, and what is USB-IF?](https://ajaysohal.com/articles/how-usb-works.html): USB power is a conversation, not a fixed voltage. Power, data and the negotiation each get their own path, and the IP lives in the negotiation.
+- [We all know piezoelectric. But what are piezoresistive materials, and can you weave them into fabric?](https://ajaysohal.com/articles/piezoresistive-fabric-sensors.html): Piezoelectric materials make a voltage under stress; piezoresistive ones change resistance. What the patents show about weaving that into fabric.
+- [Artificial motion clarity: black frame insertion (BFI)](https://ajaysohal.com/articles/black-frame-insertion-motion-clarity.html): Why two 60 Hz displays can look completely different in motion, and what persistence has to do with it.
+- [Inside 3GPP: how telecom standards become intellectual property](https://ajaysohal.com/articles/3gpp-standards-intellectual-property.html): Every 3GPP release is a negotiated technical consensus between hundreds of companies. Embedded within those specifications are thousands of patent claims.
+- [Why engineering knowledge matters in intellectual property](https://ajaysohal.com/articles/engineering-knowledge-intellectual-property.html): A claim that reads “a processor configured to…” can only be properly evaluated by someone who understands what a processor actually does at the instruction level.
+- [Patents reveal technology trends before products launch](https://ajaysohal.com/articles/patents-reveal-technology-trends.html): Patent filings are technical disclosure that precedes commercialisation by years. The most important signals are often already filed, waiting to be read correctly.
+- [The need for AI standardization in IP](https://ajaysohal.com/articles/ai-standardization-in-ip.html): The surge of AI in intellectual property is not new. DABUS, inventorship and the question of who owns what an AI creates.
+
+## Elsewhere
+
+- [LinkedIn](https://www.linkedin.com/in/ajaysohal)
+- [Medium](https://medium.com/@ajaesohal)
+- [3GPP Through The Ages on Amazon](https://www.amazon.com/3GPP-Through-Ages-Rahul-Vijh-ebook/dp/B0G67CX9LN/)
+
+## Optional
+
+- [Full text of the site for AI assistants](https://ajaysohal.com/llms-full.txt)

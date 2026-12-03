@@ -1,0 +1,624 @@
+# Ajay Sohal: full text
+
+Source: https://ajaysohal.com/ · Generated 2026-12-02
+
+> Ajay Sohal (AJ) is a patent analyst and Senior Research Analyst at Copperpod IP. He builds infringement and SEP claim charts, reviews source code in active patent litigation and analyses standard-essential patents across 3GPP, Qi and HEVC.
+
+## Key facts
+
+- Name: Ajay Sohal (goes by AJ)
+- Role: Senior Research Analyst at Copperpod IP (since July 2023); patent analyst
+- Work: infringement and SEP claim charts (1,000+ built, about 67% used in litigation); source code review for plaintiffs in active patent litigation (smartphone imaging, telecom backhaul); standard-essential patent analysis across 3GPP, Qi and HEVC; prior art, validity and invalidity; freedom to operate; patent landscapes; continuation claim drafting (client patent granted); litigation support (motion-to-dismiss responses, damages calculations); 500+ portfolios screened for licensing, typically 10+ likely licensees each
+- Sectors: telecom, IoT, AR/VR, smartphones, medical devices, automotive
+- Engineering background: Diploma (Hons.) in Electrical Engineering; B.E. in Electronics and Communication Engineering, Panjab University; embedded systems engineer at CSIR-CSIO (real-time methane detection with TDLAS: 75% noise reduction, about 90% accuracy)
+- Publication: co-author of "3GPP Through The Ages: A Guidebook" (https://www.amazon.com/3GPP-Through-Ages-Rahul-Vijh-ebook/dp/B0G67CX9LN/)
+- Training: WIPO Academy General Course on IP (DL-101), 2026; NIPAM IP Awareness and Training Programme, IP Office India, 2026
+- Tools: USPTO, WIPO, Espacenet, Derwent, PatBase, Questel; C, Python, MATLAB, SQL, Bash, Git, Linux
+- Currently open to conversations about technology, innovation and intellectual property
+- Contact: the form at https://ajaysohal.com/#contact · LinkedIn https://www.linkedin.com/in/ajaysohal · 30-minute call https://calendly.com/ajaesohal/connect-with-me
+
+## About
+
+I work out how products really work, then prove it. It started with my old Samsung smartphone: I took it apart and replaced its camera myself, and I’ve wanted to know what’s underneath things ever since.
+
+That curiosity became a diploma in electrical engineering and a degree in Electronics & Communication Engineering at Panjab University. At CSIR-CSIO I worked as an embedded systems engineer on real-time methane detection, comparing signal-processing techniques until noise came down by 75%. I learned to build the thing, measure it, and let the measurement correct the story I’d told myself. In 2021, PGIMER invited me to speak on using Python to analyse and visualise experimental data.
+
+In 2023 I joined Copperpod IP, and found that a patent claim is a precise technical description of how an invention behaves. Testing one takes the same mind that could have built it. Since then I’ve built more than 1,000 claim charts, about 67% of them used in litigation; reviewed source code for plaintiffs in active cases; analysed standard-essential patents across 3GPP, Qi and HEVC; and supported litigation teams on motion-to-dismiss responses, opposing arguments and damages.
+
+Today I’m a Senior Research Analyst, and I review charts to the standard a courtroom expects. Alongside the IP work I’m learning embedded C on an STM32, and I write something every week. The lesson from the lab still holds: a datasheet tells you what a part claims; a bench tells you what it does.
+
+## Frequently asked questions
+
+### Who is Ajay Sohal?
+Ajay Sohal (AJ) is a patent analyst and Senior Research Analyst at Copperpod IP. He builds infringement and SEP claim charts, reviews source code in active patent litigation and analyses standard-essential patents across 3GPP, Qi and HEVC.
+
+### What kind of patent work does Ajay Sohal do?
+Infringement and SEP claim charts, source code review, prior art search, validity and invalidity analysis, freedom-to-operate studies, patent landscapes, continuation claim drafting and litigation support, including motion-to-dismiss responses and damages calculations. He has built more than 1,000 claim charts, about 67% of them used in litigation, and screened 500+ patent portfolios for licensing.
+
+### Which standards does he analyse?
+3GPP cellular standards, the Qi wireless charging standard and HEVC video coding, reading the specifications side by side with patent claims to assess essentiality.
+
+### What is his engineering background?
+A diploma (Hons.) in electrical engineering and a B.E. in Electronics and Communication Engineering from Panjab University. Before patent work he was an embedded systems engineer at CSIR-CSIO, building real-time methane detection with tunable diode laser absorption spectroscopy (TDLAS).
+
+### Has Ajay Sohal published anything?
+He co-authored 3GPP Through The Ages: A Guidebook, and writes regularly about patents, wireless standards and engineering on ajaysohal.com and Medium.
+
+### How can I contact Ajay Sohal?
+By email, on LinkedIn, or by booking a 30-minute call; the contact details are at the bottom of every page. He is currently open to conversations about technology, innovation and intellectual property.
+
+## Case studies (anonymised)
+
+The case studies presented here are intended to offer a glimpse into my research approach. Client and matter details remain confidential, but I’m always open to discussing my work, exchanging insights, and guiding others interested in patent research and analytics.
+
+### The code behind the claim
+*Smartphones + telecom · source code review*
+
+**Problem.** Product documentation stops short of how the software actually works. In litigation, the answer is in the code.
+
+**What I did.** Reviewed a large smartphone imaging codebase for the plaintiff in active litigation, mapping capture and processing functions to claim elements, and mapped a major telecom company’s backhaul source code to patent claims.
+
+**Outcome.** Infringement positions grounded in the defendant’s own code, not in marketing material or inference.
+
+**How I worked it.** Start from the claim: each element becomes a question the code has to answer. Follow the behaviour down to the code that implements it. Cite the evidence for every element, so the chart holds up when the other side reads it.
+
+**Lesson.** Documentation says what a product should do. Code says what it does.
+
+### Surface similarity, substantive difference
+*Medical devices · infringement + validity*
+
+**Problem.** Find who practises two medical-imaging device patents, then hold the line when the other side cites a prior-art reference that looks uncomfortably close.
+
+**What I did.** Mapped the market broadly, then claim-mapped a shortlist element by element, using regulatory filings that disclose more than any product page. On validity, traced the reference’s priority chain.
+
+**Outcome.** A defensible set of targets across several large device makers. The prior art fell away: the features it relied on were new in a continuation-in-part and couldn’t borrow the parent’s date.
+
+**How I worked it.** Screen the market broadly, then chart a shortlist element by element. Rely on technical documents, not marketing pages. On validity, check what a reference is actually entitled to before accepting it.
+
+**Lesson.** In this domain, the details are where cases are won or lost.
+
+### Expired, not exhausted
+*Automotive · evidence for litigation*
+
+**Problem.** A nine-asset driver-assistance family had expired a year earlier. What can still be recovered, and what evidence will survive opposing counsel?
+
+**What I did.** Fixed the damages window first, then ran every source through four tests: right legal entity, the defendant’s own voice, the right model year, and a part number tying hardware to a vehicle sold in time.
+
+**Outcome.** Charts for the strongest assets that say exactly what the evidence supports. Where proof ran out, the chart says so instead of leaning on inference.
+
+**How I worked it.** Fix the damages window first. Test every piece of evidence for the right entity, product and date. Where proof runs out, say so in the chart.
+
+**Lesson.** A claim that maps is a hypothesis. A chart that survives scrutiny is evidence.
+
+### One word, a different answer
+*Medical devices · claim reading*
+
+**Problem.** A product that looked like a clean match: every element present, every part in the right place.
+
+**What I did.** Read the claim line by line, out loud, before signing off. One limitation required a part to push through another to reach its position.
+
+**Outcome.** The part was built in position; nothing pushed through anything. Not a match. A different claim in the same patent pointed to a better target.
+
+**How I worked it.** Read the requirement slowly, word by word. Test the product against the small words, not just the nouns. Report the gap rather than paper over it.
+
+**Lesson.** The real requirement usually lives in how things relate, not in what is there.
+
+### Claims written for the market
+*Prosecution · continuation claims*
+
+**Problem.** A client’s patent family left room for a continuation. Could new claims read on products already on sale, and still be granted?
+
+**What I did.** Studied the products on the market and the original specification side by side, then drafted continuation claims that read on those products while staying within what the specification supports.
+
+**Outcome.** The continuation claims read on products in the market, and the client’s patent was granted.
+
+**How I worked it.** Understand how the products on sale behave. Find the support for that behaviour in the original disclosure. Draft claims that satisfy both.
+
+**Lesson.** The best claim describes what the market already does.
+
+### Where IP thins
+*Wireless · technology landscapes*
+
+**Problem.** Map thousands of filings in a fast-moving wireless field into something a decision-maker can act on.
+
+**What I did.** Built a taxonomy along mutually exclusive dimensions, then read assignee concentration, filing timelines against standards and deployment cycles, and geography.
+
+**Outcome.** A clear picture of where the field is crowded, where it is thinning, and where the next contest is likely to be: white space, not just volume.
+
+**How I worked it.** Clean and group the filings before counting them. Read the trends against the standards timeline. Point to where coverage is thin, and why it matters.
+
+**Lesson.** Filings arrive before products do. The trick is reading where they stop.
+
+## Questions he answers
+
+- **Does this product actually practise this claim?** (Infringement & claim charts): More than 1,000 claim charts against commercial products, about a third of them used in litigation.
+- **What does the code actually do?** (Source code review): Large codebases reviewed for plaintiffs in active litigation, functions mapped to claim elements.
+- **Is this patent truly essential to the standard?** (SEP analysis: 3GPP, Qi, HEVC): Standards specifications and patent claims read side by side: cellular, wireless charging and video coding.
+- **Is there prior art that changes the picture?** (Prior art, validity & invalidity): Searches and analysis for both assertion and defence, before and during litigation.
+- **Can this launch without stepping on someone’s patent?** (Freedom to operate): Checking a product against live patents before it ships, so the risk is understood rather than discovered.
+- **Who should license this portfolio?** (Licensing targets): 500+ portfolios screened for infringement and licensing potential, typically 10+ likely licensees each.
+
+## Toolkit
+
+- **Patent analysis:** Infringement and SEP claim charting · validity and invalidity · prior art search · freedom to operate · landscapes · claim drafting · licensing targets
+- **Technical analysis:** Source code review · product teardown and reverse engineering · standards (3GPP, Qi, HEVC) · embedded systems · signal processing
+- **Litigation support:** Motion-to-dismiss response strategy · responses to opposing-party arguments · damages calculations · litigation-grade chart review
+- **Databases & tools:** USPTO · WIPO · Espacenet · Derwent · PatBase · Questel · C · Python · MATLAB · SQL · Bash · Git · Linux
+
+## Articles
+
+### It looked like a match. One word said otherwise.
+
+URL: https://ajaysohal.com/articles/one-word-through.html
+Published 14 Nov 2026. Category: Claim reading. By Ajay Sohal.
+
+In short: On a quick read, every element was there. Then we read the requirement out loud, and one small word changed the answer.
+
+A few months back, my team and I were reviewing a project, and at first glance it looked like a clean match.
+
+Every element we were looking for was there and in the right place. On a quick read, it was done.
+
+Before signing off, we did what we always do: went back to the requirement and read it line by line, out loud. One line said a part had to push through another to get into position.
+
+In this case, that part was already in position. Nothing pushed through anything. It had been built that way.
+
+It was close, but it didn’t meet the requirement, and the only difference was “through.”
+
+## The trap
+
+This is the trap in this kind of work. It’s easy to check the nouns: is this part here, is that part here. The real conditions are usually in how things relate. And it’s often easy to miss the verbs and other minute details because our brains match patterns. When 90% of what we see looks familiar, we fill in the other 10% ourselves. That’s fast, and most of the time it works. When it doesn’t, the cost is high. And then in this case nobody asks how the part got to where it was. In what order? Under what condition?
+
+> Our reviews skim the objects and slow down on the small words: through, before, only, each, directly, while. That’s often where the actual requirement is.
+
+## A failed reading doesn’t close the file
+
+A failed reading doesn’t close the file either. Another requirement in the same document can still fit, and that’s exactly where this one led us to a better answer.
+
+None of that would have come out if the sentence hadn’t been read one more time.
+
+### How USB works: one cable, two jobs, and what is USB-IF?
+
+URL: https://ajaysohal.com/articles/how-usb-works.html
+Published 27 Jul 2026. Category: Standards. By Ajay Sohal.
+
+In short: USB power is a conversation, not a fixed voltage. Power, data and the negotiation each get their own path, and the IP lives in the negotiation.
+
+You plug your phone into a laptop and two things happen at once: the battery fills up, and your photos copy over. One thin cable, two completely different jobs. How?
+
+Well, USB is governed by a standards body, the **USB Implementers Forum (USB-IF)**, which publishes the specifications. Companies that want to sell compliant, logo-bearing products build to those specs. This is the same structural pattern as telecom standards like 3GPP: a written specification defines interoperable behaviour, and everyone implements to it.
+
+The valuable intellectual property isn't in the electricity — putting five volts on a wire is not interesting. The IP lives in the **methods**: how two devices detect each other, how they negotiate a safe voltage, how fast-charging schemes step through voltage levels, how a reversible connector figures out its own orientation. Fast-charging in particular has generated substantial patent activity, split between the standardised approach and various proprietary ones layered on top.
+
+That split creates a live distinction. Some techniques are **essential** to implementing the published standard — if patented, these raise the same standard-essential-patent (SEP) and FRAND-licensing questions familiar from wireless. Others are **proprietary**: a manufacturer's own charging protocol that only works with its own charger, deliberately kept outside the standard. Mapping a charging chip's real behaviour to either a published spec clause or a proprietary patent claim is exactly the kind of claim-charting and standards analysis that patent work involves.
+
+## It’s a foundational skill in embedded systems
+
+If you build hardware, USB appears the moment your device needs power or programming over a cable.
+
+The negotiation is usually handled by a **dedicated chip** — a USB-C power-delivery controller or charging IC that manages detection, orientation, and power negotiation, then reports the result to your microcontroller over a simple bus like I²C. Your firmware asks the chip "what did we agree on?" rather than driving the signalling itself.
+
+But you still have to **respect the negotiated power budget**. Switch on a hungry radio or motor assuming plenty of current when only a little was granted, and you'll brown out the whole board. And on an ARM Cortex-M board (STM32 and similar), USB is often your **lifeline**: it flashes firmware, streams debug logs, and powers the board — all at once. That "charge and data together" trick is working for *you* every time you develop.
+
+Keep both of these in mind. Everything below is the machinery that makes them possible.
+
+## What’s actually inside the cable
+
+USB stands for **Universal Serial Bus**. "Serial" matters: data travels one bit after another down a wire, rather than many bits side by side. That keeps the cable thin and cheap — half the reason USB took over the world.
+
+A classic USB 2.0 cable has **four wires**:
+
+| Wire | Name | Job |
+
+| VBUS | +5V power | Delivers electrical power |
+
+| GND | Ground | Return path for power, reference for signals |
+
+| D+ | Data positive | One half of the data pair |
+
+| D− | Data negative | The other half of the data pair |
+
+The answer to our whole question is already visible here. Power has its **own two wires** (VBUS and GND). Data has its **own two wires** (D+ and D−). They aren't fighting over the same path — they run in parallel down the same jacket. That physical separation is the foundation of "charge and transfer at once."
+
+## How data moves: differential signalling
+
+Notice data uses *two* wires, not one. Why not send the signal on a single wire against ground?
+
+The answer is **noise**. A cable is an antenna; it picks up interference from motors, radios, and neighbouring wires. USB uses a trick called **differential signalling**: the receiver measures **D+ against D−**, not against ground. The two wires are twisted together, so noise hits both almost identically — and when the receiver subtracts one from the other, the noise cancels and the real signal survives.
+
+Picture two people shouting the same message from hilltops in a windstorm. The wind hits both voices equally. Listen to the *difference* between them and the wind disappears. This is why USB works over a cheap cable, and it's a pattern you'll meet again in HDMI, Ethernet, and PCIe.
+
+## How power moves: the "how much?" problem
+
+Power seems simple — 5 volts on VBUS, connect ground, done. But a tiny keyboard and a hungry fast-charging phone plug into the same port. How much current is the port *allowed* to give? Too little and the phone crawls; too much to a device that can't handle it and you risk overheating.
+
+Early USB used fixed budgets: USB 2.0 allowed about 2.5 watts, USB 3.0 about 4.5 watts. Fine for a mouse, painfully slow for a phone. Which brings us to the actual cleverness.
+
+## How a phone chooses: charge, transfer or both
+
+Here's the mental model that makes everything click:
+
+**USB power is a conversation, not a fixed voltage.**
+
+When two smart devices connect, they don't just dump power across the wire. They *talk* first: "How much can you supply?" "How much can I safely take?" "Which of us is providing power?" Only then does full power flow. And that conversation happens *while data also flows*, because they use different resources. There are two ways this negotiation happens.
+
+## The old way: signalling on the data lines
+
+Before there was a dedicated channel, chargers advertised themselves using **D+ and D−** — but only as a static, one-time signal, not during actual high-speed transfer. A dumb wall charger places a specific resistance across D+ and D−, effectively saying: *"I'm a charger, not a computer — pull more current."* The phone reads this and unlocks faster charging. This is defined in the USB **Battery Charging (BC 1.2)** specification.
+
+## The modern way: USB-C and a dedicated channel
+
+USB-C added more pins, and among them a game-changer: the **CC line** (Configuration Channel) — a separate wire dedicated entirely to negotiation. This is the elegant solution:
+
+- **Power negotiation** happens on the CC line.
+- **Data** happens on its own high-speed pairs.
+- **Power** flows on VBUS and GND.
+Three separate resources, three separate jobs, all at once. Over the CC line the devices run the **USB Power Delivery (USB-PD)** protocol — a real digital conversation that can renegotiate on the fly, stepping voltage up to 20V or beyond and pushing 100W+, while your files keep copying uninterrupted.
+
+## So how does the phone decide?
+
+This is the heart of your question. When you plug in, a short handshake resolves several choices, and the phone participates in each:
+
+- **Detection and orientation.** Each side has resistors on the CC line. By reading the CC voltage, they confirm the other is present and figure out which way the reversible connector is plugged in.
+- **Who supplies power?** They assign roles: the *source* (usually the laptop or charger) supplies power, the *sink* (the phone) consumes it. USB-C even lets these roles swap — a phone can power a small accessory. This is the phone "choosing" whether it's charging *from* the cable or delivering power *out*.
+- **How much power?** Over the CC line, the phone asks what profiles the source offers, and they agree on a voltage and current. VBUS ramps to that level. The phone won't pull fast-charge current until the source has confirmed it can safely supply it.
+- **Data, in parallel.** Meanwhile, on the high-speed pairs, the classic USB handshake runs: the host asks "who are you?", the phone replies with its identity (a *descriptor*), and the host loads the right driver. This is where the phone chooses *what kind of data device* to be — a storage drive, a tethering modem, a camera (MTP), or a debug port.
+So the phone rarely picks a single lane of "charge OR data." It negotiates a full arrangement: an agreed power level *and* a data identity, both settled in a fraction of a second. When you see a "Charging only / File transfer / Photos" menu pop up on your phone, that menu is you steering step 4 of this negotiation.
+
+The result: **modern USB charges and transfers simultaneously because power, data, and the negotiation about power each get their own dedicated path** — and the phone gets a say in every part of the arrangement.
+
+## Wrap-up
+
+USB looks like one thing through a single connector, but it's really three cooperating systems: power on VBUS and ground, data on a noise-resistant differential pair, and — in modern USB-C — a dedicated CC line carrying the negotiation that decides how everything is shared. A phone doesn't choose "charge *or* transfer"; it negotiates a complete arrangement of power direction, power level, and data role, all at once and in an instant.
+
+The genuinely clever part isn't the electricity — it's that fast, safe **conversation**. And that's exactly why USB rewards a closer look: for standards and patent work, the conversation is where the essential-versus-proprietary IP concentrates; for embedded systems, it's the negotiation your firmware must read and respect before it powers anything on. Understand the handshake, and you understand USB.
+
+### We all know piezoelectric. But what are piezoresistive materials, and can you weave them into fabric?
+
+URL: https://ajaysohal.com/articles/piezoresistive-fabric-sensors.html
+Published 24 Jul 2026. Category: Materials. By Ajay Sohal.
+
+In short: Piezoelectric materials make a voltage under stress; piezoresistive ones change resistance. What the patents show about weaving that into fabric.
+
+I spent the last few days inside piezoresistive fabric and material patents for a client project.
+
+Then a LinkedIn post (Source: [https://www.linkedin.com/posts/harris-matzaridis-26409846_3d-4d-med-ugcPost-7480918695096057856-9_18/](https://www.linkedin.com/posts/harris-matzaridis-26409846_3d-4d-med-ugcPost-7480918695096057856-9_18/)) stopped my scroll: Piezochromic materials that change color under pressure, and foams where you can literally see a 3D pressure map form. Two completely different ways of sensing force that I hadn’t looked into.
+
+That sent me down a rabbit hole — and it made me realize most of us only know one member of the piezo family. So here’s what the patent literature and a bit of digging taught me about the other two.
+
+## Piezoelectric vs. Piezoresistive — the distinction that matters
+
+Piezoelectric materials generate a voltage when stressed. Squeeze the crystal, get electricity. That’s the effect everyone knows from lighters, microphones, and energy-harvesting demos.
+
+Piezoresistive materials do something different: their electrical *resistance* changes when force is applied. No voltage is generated. You run a small current through the material and read how resistance shifts as pressure changes. It’s a sensing mechanism, not a power source.
+
+> *Why does this distinction matter? Wearables. Piezoelectric sensors are more sensitive in a lab, but they drift with temperature and bending — a real problem when a sensor is strapped to a moving human body. Piezoresistive sensors trade raw sensitivity for stability, durability, and low cost. That trade-off is exactly why they dominate textile and on-body applications — and why the patent activity in this space is so heavily weighted toward piezoresistive designs.*
+
+## Can you actually build this into fabric? Yes — and the patents show how
+
+This was the core of my project. The engineering goal: give ordinary textile the resistance-changes-under-pressure behavior without making it stiff or uncomfortable.
+
+Mechanically, most designs in the filings rely on one of two effects:
+
+- A conductive filler network inside the fabric — carbon nanotubes, conductive polymers, silver particles — that gets pushed closer together as the material compresses, lowering resistance.
+- A layered “sandwich” structure — two conductive textile layers separated by a thin spacer, where pressure increases the contact area between layers. This is the FSR mechanism (more on that below).
+And the manufacturing routes that keep showing up:
+
+- Conductive yarn weaving/knitting — silver-coated or carbon-loaded yarn woven directly into the textile. Jacquard looms are common because the weave pattern is programmable, so the fabric itself becomes the sensor rather than something bonded on afterward.
+- Dip-coating — the whole textile is submerged in conductive solution (CNT ink, silver-filled polymer), much like dyeing. Unstructured; the entire surface picks up conductivity.
+- Screen printing — conductive paste deposited in a defined pattern, giving precise control over where the sensing area sits.
+- Inkjet printing — a newer route using particle-free reactive silver inks that conformally coat individual fibers, preserving stretch and breathability.
+- Layer stacking — single, double, or quadruple sensing layers depending on the sensitivity and range needed. More layers, more resolution — at the cost of thickness.
+
+## FSR — the trick inside most fabric pressure sensors
+
+FSR stands for force-sensitive resistor, and it’s the specific mechanism behind most piezoresistive fabric and film sensors on the market.
+
+Two conductive layers face each other across a small gap. No pressure → layers barely touch → high resistance. Apply force → contact area grows → resistance drops. It’s essentially a variable switch, not a strain gauge: it measures force on the surface, not deformation of the substrate underneath.
+
+Where it shows up:
+
+- Smart insoles for gait analysis and plantar pressure mapping
+- Prosthetics — localizing contact pressure in real time
+- Gesture-recognition gloves and armbands
+- Smart seating, retail shelving, point-of-sale detection
+Why it wins: cheap, durable (published designs survive thousands of compression cycles), and far more stable under bending and heat than piezoelectric alternatives. Lower raw sensitivity, much better real-world behavior.
+
+## Piezochromic materials — pressure you can see
+
+Piezochromic materials — a subset of the broader *mechanochromic* family — change color or fluorescence under mechanical force. No battery. No circuit. No data pipeline. The pressure itself is the readout, visible to the naked eye. Where a piezoresistive sensor gives you a *number*, a piezochromic material gives you a *picture* — you can see exactly where force was applied and, often, how much.
+
+How it actually works. The reversible versions rely on *mechanophores* — force-sensitive molecular switches built directly into the polymer chain. The most-studied is spiropyran: under mechanical stress, a bond in the molecule opens up (a ring-opening reaction), extending its electronic structure and producing a visible color and fluorescence change. Release the force and it closes back. This is what lets the material *locally* visualize stress — color appears precisely where the polymer is being deformed, so the material effectively maps its own strain history. Newer mechanophores (oxazine-based ones, for example) were developed specifically to respond faster and cycle without fatigue, which is the main weakness of first-generation spiropyran systems.
+
+Two flavors matter for product design:
+
+- Irreversible — a microencapsulated dye ruptures under pressure and stains permanently. The color change is one-way because it’s driven by physically breaking the capsules. Ideal for tamper-evidence, one-time impact indicators on packaging, and damage flags on protective gear (a helmet that visibly marks where it took a hit). Typical activation pressures sit in the tens-of-kPa range, so ordinary handling won’t trigger them but a real impact will.
+- Reversible — based on mechanophore ring-opening, fluorescence shifts, or crystal-structure changes. Because it resets, it suits precision pressure calibration, repeated-use pressure-mapping surfaces, and — the application I find most interesting — real-time structural health monitoring, where a load-bearing polymer part changes color in the exact spot a micro-crack is forming, long before it’s visible as damage.
+Why it wins: zero power draw, instant visual feedback, and it works anywhere embedding electronics is impractical — inside packaging, on a structural surface, across a large area, or in environments where wiring and batteries are a liability. The trade-off is that it’s qualitative-to-semi-quantitative: great for *where* and *roughly how much*, not a substitute for a calibrated digital pressure reading.
+
+## Where piezoresistive materials actually show up
+
+Once you understand the mechanism, you start seeing it everywhere — because the same “resistance-changes-under-pressure” trick maps onto almost anything a human touches, wears, or stands on.
+
+- AR/VR and spatial computing. Gloves and controllers with piezoresistive fabric across the fingertips and palm capture grip force and finger pressure — not just position, but how hard you’re squeezing. That’s the difference between a hand that hovers in a virtual scene and one that can register picking up a delicate object versus crushing it. Pressure-sensitive fabric is lighter and more flexible than rigid sensor arrays, which matters when it’s strapped to a moving hand for hours.
+- Gloves — beyond VR. The same idea drives industrial and medical gloves: grip-strength monitoring for rehab, detecting whether a surgeon or worker is applying safe pressure, and gesture-based controls where a pinch or squeeze triggers an action. Sign-language translation gloves are a recurring theme in the filings.
+- Footwear and smart insoles. One of the most mature applications. Piezoresistive sensing built into the insole maps plantar pressure in real time — useful for gait analysis, running-form coaching, diabetic foot-ulcer prevention (flagging sustained pressure points before they become wounds), and balance monitoring for older adults at fall risk.
+- Bags and wearables. Straps and panels that sense load distribution — a backpack that warns when weight is unevenly carried, or luggage that estimates its own weight. More broadly, any garment seam or strap becomes a candidate sensing surface without adding rigid electronics.
+- Mats and large-area sensing. Floor mats for fall detection in elder care, occupancy and posture sensing in smart seating, sleep and breathing monitoring under a mattress, and industrial safety mats that detect a person stepping into a hazard zone. Large-area piezoresistive textile is cheap enough to cover a whole surface, which rigid sensors can’t do economically.
+- Robotics and prosthetics. Tactile “skin” that gives a gripper or a prosthetic hand a sense of contact force — so it can hold an egg without breaking it, or localize exactly where it’s touching something.
+
+## What the filings tell you about where this is heading
+
+Reading across the patent landscape and recent literature, a few patterns are hard to miss:
+
+- Nanomaterial fillers (CNTs, MXene, graphene derivatives) are displacing older conductive fillers — they reach ultra-low percolation thresholds, so less material delivers the same conductivity with a smaller stiffness penalty.
+- Printed manufacturing (inkjet, screen, roll-to-roll) is what’s pulling these materials out of the lab and into mass production — smart packaging, disposable medical sensors, large-area textiles.
+- Passive, battery-free sensing — piezochromic especially — is gaining ground wherever embedding electronics is impractical.
+The flexible/wearable sensor market is already worth several billion dollars, with most analyses projecting high-single to double-digit annual growth into the early 2030s — pressure sensors and smart textiles among the fastest-moving segments.
+
+And here’s the part I keep coming back to: piezoresistive fabric and piezochromic materials don’t compete — they’re complementary. A single product could plausibly use FSR fabric for continuous, quantified pressure data and a piezochromic layer as a zero-power visual indicator when electronics aren’t practical.
+
+That’s the piezo rabbit hole — one that started in a patent claim chart and ended somewhere between materials chemistry and sensor engineering.
+
+### Artificial motion clarity: black frame insertion (BFI)
+
+URL: https://ajaysohal.com/articles/black-frame-insertion-motion-clarity.html
+Published 19 Jun 2026. Category: Display tech. By Ajay Sohal.
+
+In short: Why two 60 Hz displays can look completely different in motion, and what persistence has to do with it.
+
+Why Two 60 Hz Displays Can Look Completely Different in Motion.
+
+A display running at 60 Hz and another running at 60 Hz can produce noticeably different motion quality. This often surprises people because refresh rate is commonly treated as the primary measure of smoothness. Yet two displays refreshing at exactly the same frequency can exhibit very different levels of motion blur.
+
+The reason is that refresh rate alone does not determine motion clarity. To understand why, it is necessary to look at how displays present images over time and how the human visual system perceives moving objects.
+
+Motion blur is usually associated with cameras, optics, or low-quality video. In modern displays, however, much of the blur people see during motion is not actually present in the image itself. Individual frames can be perfectly sharp. The blur emerges during the interaction between the display and the viewer’s eyes.
+
+> Two displays can show the same frames at the same speed and still tell a different story in motion.
+
+When a moving object crosses the screen, the eyes naturally track that object. Instead of remaining fixed in one position, the eyes smoothly follow its movement. The display, meanwhile, presents a sequence of discrete frames. What happens between those frames depends on the display technology.
+
+Most modern LCD and OLED panels operate using a method known as sample-and-hold. In a sample-and-hold display, each frame remains visible continuously until the next frame arrives. A 60 Hz display refreshes every 16.7 milliseconds, meaning each frame is held on screen for the entire 16.7 ms interval.
+
+At first glance, this seems reasonable. The display receives a frame and keeps showing it until a new one becomes available. The problem appears when the eyes begin tracking motion.
+
+Suppose a moving object travels across the screen while the display is holding a frame. The eyes continue following the object’s motion smoothly. However, the displayed image remains stationary for the duration of that frame. As a result, the image sweeps across the retina while the eyes are moving.
+
+The visual system effectively integrates this information over time. Instead of perceiving a perfectly sharp moving object, the brain combines multiple retinal positions into a single perception. The result is motion blur.
+
+Importantly, the blur is not contained within any individual frame. If the video is paused, each frame may appear perfectly crisp. The blur only emerges while motion is being viewed and tracked by the eyes.
+
+This phenomenon is often described in terms of display persistence. Persistence refers to how long an image remains visible before disappearing. In a sample-and-hold display, persistence is effectively equal to the frame duration because the image stays illuminated throughout the entire refresh interval.
+
+Higher persistence generally produces more motion blur. Lower persistence generally produces less.
+
+This relationship helps explain why increasing refresh rate improves motion clarity. When refresh rate rises, frame duration becomes shorter.
+
+> A 60 Hz display holds each frame for approximately 16.7 milliseconds.
+
+> A 120 Hz display holds each frame for approximately 8.3 milliseconds.
+
+> A 240 Hz display holds each frame for approximately 4.2 milliseconds.
+
+As frame duration decreases, persistence decreases as well. Since the eyes spend less time tracking a stationary image, perceived motion blur is reduced.
+
+This is one reason high-refresh-rate displays often look clearer during motion than lower-refresh-rate displays. The improvement is real and measurable.
+
+However, increasing refresh rate does not completely eliminate the underlying issue. Even at 120 Hz or 240 Hz, frames are still being held on screen for a finite amount of time. The sample-and-hold behavior remains. Motion blur becomes smaller, but it does not disappear entirely.
+
+This distinction is important because it reveals that refresh rate and motion clarity are related but not identical concepts. Refresh rate determines how often new images arrive. Persistence determines how long each image remains visible. Both influence motion quality.
+
+Once persistence is recognized as the root of the problem, a different solution becomes possible.
+
+Instead of continuously displaying each frame until the next one arrives, the display can deliberately shorten the visible period of each frame. This is the idea behind Black Frame Insertion, commonly abbreviated as BFI.
+
+Black Frame Insertion works by placing a dark interval between successive frames. A frame appears briefly, the screen goes dark, the next frame appears, and the process repeats continuously. The transitions occur so quickly that viewers generally perceive a stable image rather than a sequence of flashes.
+
+The key effect is that the image is no longer visible for the entire refresh cycle. Even though the display may still operate at the same refresh rate, the visible duration of each frame is reduced.
+
+Consider a simplified example. On a conventional 60 Hz sample-and-hold display, each frame may remain visible for nearly the full 16.7 milliseconds. With Black Frame Insertion, the image might be shown for only a portion of that interval before the display turns dark. The effective persistence becomes much shorter.
+
+The reduction in persistence means the eyes spend less time tracking a stationary image. As a result, the amount of retinal smearing decreases and moving objects appear sharper.
+
+What viewers often notice is not an increase in detail, but an increase in motion definition. Fast-moving objects retain clearer edges. Fine textures remain easier to distinguish during movement. Scrolling text becomes more legible. Motion appears more precise because less blur is generated by the display’s temporal behavior.
+
+The principle is not new.
+
+Cathode Ray Tube (CRT) displays naturally exhibited low persistence. When an electron beam excited the phosphor coating on the screen, the phosphor emitted light briefly and then rapidly faded. Each image existed only for a short moment before disappearing. The screen was effectively dark for much of the refresh cycle.
+
+Because of this behavior, CRTs often delivered exceptional motion clarity despite operating at refresh rates that would seem modest by modern standards.
+
+Black Frame Insertion attempts to recreate this low-persistence characteristic on technologies that are inherently sample-and-hold.
+
+The technique is effective, but it comes with significant trade-offs.
+
+The most obvious drawback is brightness. Whenever the screen spends part of its time displaying black, it emits less light overall. Unless brightness is increased during the visible portion of the cycle, the image becomes dimmer.
+
+Another limitation is flicker. As persistence is reduced, the transitions between bright and dark states become more pronounced. Some viewers are sensitive to this flickering effect, particularly at lower refresh rates. What appears comfortable to one person may be distracting or fatiguing to another.
+
+Power consumption and thermal constraints can also become factors because displays often need to drive pixels or backlights harder to compensate for lost brightness.
+
+These compromises help explain why Black Frame Insertion never became the universal solution to motion blur.
+
+The display industry largely pursued higher refresh rates instead. Increasing refresh rate improves motion clarity while avoiding many of BFI’s drawbacks. A 120 Hz, 144 Hz, or 240 Hz display can reduce persistence naturally through shorter frame durations without introducing large dark intervals or visible flicker.
+
+Modern displays often combine multiple techniques. Some LCDs use backlight strobing, where the panel remains active but the backlight flashes briefly. This creates a low-persistence effect similar to Black Frame Insertion while preserving certain implementation advantages. Other systems rely on frame interpolation, generating additional intermediate frames to increase motion smoothness, though this approach introduces its own artifacts and does not directly address persistence in the same way.
+
+The importance of low persistence becomes even more apparent in virtual and augmented reality systems.
+
+In a headset, the display occupies most of the user’s field of view while the head is constantly moving. If an image remains visible for too long after head movement begins, the visual scene appears to lag behind physical motion. The eyes receive information that does not perfectly align with signals coming from the vestibular system, the sensory system responsible for detecting balance and movement.
+
+This mismatch contributes to discomfort and motion sickness.
+
+For this reason, modern VR systems place enormous emphasis on low-persistence display operation. Rather than displaying each frame continuously, the image is flashed briefly and then removed before the next update. This minimizes motion smear and helps virtual objects remain visually anchored to the world as the user moves.
+
+In this context, low persistence is not merely an image-quality enhancement. It is a fundamental requirement for comfort and spatial stability.
+
+Understanding Black Frame Insertion ultimately requires separating several concepts that are often treated as interchangeable. Refresh rate determines how frequently new frames are delivered. Persistence determines how long each frame remains visible. Motion clarity depends heavily on persistence because the eyes continuously track moving objects.
+
+A display can have a high refresh rate and still exhibit some motion blur if frames remain visible for too long. Conversely, a display can achieve remarkably clear motion by reducing persistence, even without dramatically increasing refresh rate.
+
+Black Frame Insertion addresses motion blur by shortening the visible lifetime of each frame. It does not create additional detail, increase frame rate, or generate new information. Instead, it changes the temporal behavior of the display so that the eyes accumulate less blur while tracking motion.
+
+*Once this distinction becomes clear, the relationship between refresh rate, persistence, motion clarity, and Black Frame Insertion becomes easier to understand. Refresh rate determines when images arrive. Persistence determines how long they stay. Motion clarity emerges from the interaction between those two factors and the way human vision processes movement. Black Frame Insertion is one method of reducing persistence, and its effectiveness comes from addressing the root cause of sample-and-hold motion blur rather than merely increasing the number of frames on screen.*
+
+### Inside 3GPP: how telecom standards become intellectual property
+
+URL: https://ajaysohal.com/articles/3gpp-standards-intellectual-property.html
+Published 22 May 2026. Category: Telecom. By Ajay Sohal.
+
+In short: Every 3GPP release is a negotiated technical consensus between hundreds of companies. Embedded within those specifications are thousands of patent claims.
+
+3GPP, the Third Generation Partnership Project, is easy to misunderstand. It sounds like a regulatory body, but it isn’t. It sounds like a consortium of researchers, but that’s not quite right either. It is, in the most accurate description, a sustained technical negotiation between the companies that build the world’s wireless infrastructure, mediated by a formal process for converting engineering proposals into global standards.
+
+The output of this process, the Technical Specifications that define LTE, 5G NR, and their successors, is what gets implemented in every smartphone, every base station, every IoT module deployed at scale. And embedded within those specifications, at every level from the physical layer to the core network, are the fingerprints of the companies whose engineers wrote the proposals that shaped them.
+
+> Standards are not discovered. They are negotiated. And negotiation leaves traces: in working group minutes, in technical proposals, and eventually in patent claims.
+
+## How a technical proposal becomes a standard
+
+The process works roughly like this: a company’s engineers identify a technical problem (say, how to efficiently allocate radio resources in a multi-user MIMO scenario) and develop a solution. They submit a technical proposal to the relevant 3GPP working group (RAN1, RAN2, SA2, and so on). The working group discusses, modifies, debates alternatives, and eventually either adopts the proposal, merges it with others, or rejects it. What gets adopted becomes part of the specification.
+
+The company that submitted the winning proposal has, at this point, done something strategically important: it has contributed a technical solution that the entire industry is now obligated to implement. And if it has filed a patent on that solution, which most large contributors do systematically, it now holds a Standard Essential Patent: a patent that cannot be designed around, because the standard itself mandates the behaviour it covers.
+
+## The SEP landscape
+
+The SEP ecosystem in telecom is enormous. Billions of dollars in licensing revenue flow annually through declarations of essentiality, FRAND (Fair, Reasonable, and Non-Discriminatory) licensing negotiations, and, when those negotiations fail, litigation. The companies with the largest declared SEP portfolios, including Huawei, Qualcomm, Ericsson, Nokia and Samsung, have spent decades building positions through active participation in standards development.
+
+Working with SEPs requires navigating two distinct technical layers simultaneously. The first is the standard itself: what does the specification say, and what technical behaviour does it mandate? The second is the patent: what does the claim cover, and does the mandated behaviour fall within that coverage? Both layers require genuine technical fluency: one in telecommunications engineering, one in patent claim construction.
+
+## Why this matters beyond telecom
+
+The 3GPP model, where standards development and IP accumulation happen in parallel, is increasingly the norm in technology, not the exception. Wi-Fi, Bluetooth, video compression (HEVC, AV1, VVC), USB, display standards: all of these involve standards bodies where companies simultaneously shape technical outcomes and build IP portfolios around the decisions they influence.
+
+Understanding how this works is not just useful for telecom analysts. It’s a mental model for understanding how technical power consolidates in any industry where interoperability standards matter, which, in the connected world, is nearly all of them.
+
+### Why engineering knowledge matters in intellectual property
+
+URL: https://ajaysohal.com/articles/engineering-knowledge-intellectual-property.html
+Published 24 Apr 2026. Category: Engineering × Law. By Ajay Sohal.
+
+In short: A claim that reads “a processor configured to…” can only be properly evaluated by someone who understands what a processor actually does at the instruction level.
+
+There is a persistent fiction in intellectual property work that technical analysis is separable from legal analysis: that the engineering questions and the legal questions occupy different lanes, and that a skilled attorney can handle one without deep fluency in the other. In my experience, this is wrong, and the gap it creates has real consequences for the quality of IP work that gets done.
+
+Patent claims are written in a specific language (formal, precise, laden with terms of art), but they are ultimately descriptions of technical systems. Every limitation in a claim corresponds to something a real device or process does in the physical world. Evaluating whether a product infringes a claim, or whether a prior art reference anticipates it, requires understanding what both the claim and the product are actually doing at a technical level.
+
+> The question is never just “does this product have a processor?” It is “does this processor, in this context, perform this specific function in a way that satisfies this claim limitation?”
+
+## Where the gap shows up
+
+The failure mode I see most often is what I’d call literal surface matching: comparing the words in a claim to the words in a product spec, and treating a vocabulary overlap as evidence of infringement. This is not analysis; it is pattern matching. It misses the cases where identical language describes technically distinct operations, and it misses the cases where different language describes the same underlying mechanism.
+
+Consider a claim covering a “neural network configured to classify input data based on learned feature representations.” A surface read might flag any product that uses machine learning for classification. But the relevant question is whether the specific architectural choices described in the claim (the feature hierarchy, the training methodology, the inference pathway) are present in the accused product. That question can only be answered by someone who understands how neural networks actually work.
+
+## The claim construction problem
+
+Before any infringement or validity analysis, claim terms must be construed: their meaning must be defined in light of the specification, the prosecution history, and the relevant prior art. This is formally a legal exercise, but it is substantively a technical one. When a claim uses a term like “substantially orthogonal” or “operatively coupled” or “high frequency,” the correct construction of that term depends on what those concepts mean in the relevant engineering domain.
+
+An attorney without a signal processing background construing “substantially orthogonal” will produce a different, and potentially incorrect, result than one who understands what orthogonality means in the context of antenna arrays or spreading codes. The legal framework is the same; the technical grounding changes the outcome.
+
+## What this means for the work
+
+The best IP analysts I’ve worked alongside treat technical depth not as a nice-to-have but as a prerequisite. They read datasheets, study architecture diagrams, and understand the difference between a hardware implementation and a software approximation of the same function. When the claim says “dedicated hardware,” they know what that means and why it matters. When the product documentation is ambiguous, they know which technical questions to ask to resolve the ambiguity.
+
+This is why engineering backgrounds, especially in electronics, signal processing, and systems architecture, translate unusually well into patent work. The mental models are directly applicable. The habit of tracing a signal through a system, or understanding a protocol stack from physical layer to application, is exactly the analytical disposition that good IP analysis requires.
+
+### Patents reveal technology trends before products launch
+
+URL: https://ajaysohal.com/articles/patents-reveal-technology-trends.html
+Published 27 Mar 2026. Category: Patent strategy. By Ajay Sohal.
+
+In short: Patent filings are technical disclosure that precedes commercialisation by years. The most important signals are often already filed, waiting to be read correctly.
+
+Most people encounter patents as a legal instrument: a document that appears in a courtroom, asserts ownership, and generates headlines when a billion-dollar verdict is reached. But before any of that, a patent is something simpler and stranger: a public record of a problem someone thought was worth solving.
+
+This is what makes patent filings genuinely useful as a technology signal. Under the patent system, disclosure is mandatory. In exchange for a limited monopoly, inventors must describe their invention with enough specificity that a skilled practitioner in the field could reproduce it. That requirement, the enablement requirement, forces a level of technical detail that press releases, product launches, and analyst reports never have to provide.
+
+> A patent filed in 2019 about AR spatial anchoring tells you more about where spatial computing was heading than any product announcement from that year.
+
+## The 18-month gap as a feature
+
+Patent applications are published 18 months after their filing date. This creates a systematic lag between when an engineer had an insight and when the world learns about it. For competitive intelligence purposes, this lag is a window. The filings visible today represent what engineers were working on a year and a half ago, and in fast-moving technology domains like semiconductor process nodes, AR/VR optics, or 5G protocol design, that’s often well ahead of any product announcement.
+
+A company quietly filing 30 patents on a particular claim structure across a two-year period is almost always building toward something. The patents are the shadow cast by the product before the product exists.
+
+## Reading portfolios, not just patents
+
+Individual patents are rarely interesting. A single filing can be a defensive move, a mistake, or a junior engineer’s side project that got pushed through. What matters is patterns across a portfolio: which claim types are clustering, which technical problems keep appearing across multiple filing dates, which inventors are listed across several filings in a domain.
+
+In practice, this kind of portfolio-level reading is what distinguishes strategic IP work from document processing. When I’m analysing a company’s position in, say, identity verification or ADAS sensor fusion, I’m not reading patents sequentially. I’m looking for the shape of their technical investment over time: where they were three years ago, where they are now, and what the trajectory suggests about where they intend to be.
+
+## The caveat: not all signals are clean
+
+Patent portfolios are also full of noise. Large companies file defensively: to build moats, to block competitors, to satisfy internal incentive structures that reward filing volume over filing quality. Not every cluster of patents represents a genuine R&D priority. Reading the signal correctly requires domain knowledge: you need to understand enough about the technology to distinguish a real technical innovation from a claim that sounds impressive but solves a problem no one actually has.
+
+That’s ultimately what makes this work interesting. It sits at the intersection of technical fluency and strategic inference: reading engineering documents not for what they say, but for what they reveal.
+
+### The need for AI standardization in IP
+
+URL: https://ajaysohal.com/articles/ai-standardization-in-ip.html
+Published 25 Jun 2024. Category: IP law. By Ajay Sohal.
+
+In short: The surge of AI in intellectual property is not new. DABUS, inventorship and the question of who owns what an AI creates.
+
+**Update, 2026.** Since this was written, the case has run its course in Australia: the Full Federal Court overturned the first-instance ruling in April 2022, and on 11 November 2022 the High Court refused special leave to appeal. An inventor named in an Australian application must be a natural person.
+
+> The surge of AI in the field of intellectual property is not new; it simply wasn’t as popular back then as it is now. The rise of generative AI platforms such as DALL-E, and Midjourney, and the integration of AI into photo editing software like Adobe Photoshop, which creates artwork, has sparked a never-ending debate.
+
+With the incursion of AI in the domain of intellectual property, legitimate concerns arise about who is actually creating, who holds the copyright, and who is the owner.
+
+> Can your AI be the inventor of your invention?
+
+> Who holds the rights to invention, AI, Or the person using the AI?
+
+> Is purely AI-based invention patentable?
+
+> Who holds the liability?
+
+These questions have arisen since the hyper boom of generative artificial intelligence.
+
+There have been significant cases around this and the one which has my attention is DABUS.
+
+DABUS, the Device for the Autonomous Bootstrapping of Unified Sentience, is an AI created by Dr. Stephen Thaler. He is the owner and creator of the AI, as well as the owner of the computer on which the AI runs and the source code of the AI.
+
+In 2021, Thaler filed patent applications in Germany, the United States, the United Kingdom, and Australia. Here’s the catch: he is not the inventor of the patent. His AI, DABUS, is the inventor, and Thaler has claimed DABUS as the inventor of the patent. This has sparked a lot of debate about ownership and the credibility of content when AI is involved, and the same issues have arisen here, but in a unique way.
+
+The US, UK, Germany, and European Patent Office (EPO) rejected the patent. As stated by the United States Patent and Trademark Office (USPTO), an inventor — defined in 35 USC § 100(f) as *“the individual or, if a joint invention, the individuals collectively who invented or discovered the subject matter of the invention” — must be a natural person*. A similar requirement holds in the UK, Germany, and EPO, where only a human can be the “inventor” of a patent.
+
+However, this is not the case in Australia. Dr. Thaler won his case in Australia regarding whether his patent, invented by DABUS, is patentable. Why is that? Here is an excerpt from the judgement given by Justice Beach, the judge in this case:
+
+*The underlying question for my determination is whether an “inventor” for the purposes of the Act and the Regulations can be an artificial intelligence system. As I have indicated, that question arises because reg 3.2C(2)(aa) requires that an applicant of a Patent Cooperation Treaty (Washington, 19 June 1970) (PCT) application must provide the name of the inventor of the invention to which the application relates.[1]*
+
+*In summary and for the following reasons, in my view an artificial intelligence system can be an inventor for the purposes of the Act. First, an inventor is an agent noun; an agent can be a person or thing that invents. Second, so to hold reflects the reality in terms of many otherwise patentable inventions where it cannot sensibly be said that a human is the inventor. Third, nothing in the Act dictates the contrary conclusion. [1]*
+
+However, despite his judgment, there was a motion of appeal on his decision by the commissioners, which states:
+
+*The Deputy Commissioner held that an artificial intelligence system cannot be an inventor because “[s]ection 15(1) is clear, but not capable of sensible operation in the situation where an inventor would be an artificial intelligence machine as it is not possible to identify a person who could be granted a patent” (at [32]). The effect of his reasoning is that an artificial intelligence system can invent something that satisfies all of the requirements of patentability Thaler v Commissioner of Patents [2021] FCA 879 2 in terms of novelty, inventiveness and utility, but such an invention will be unpatentable because the Act requires a human inventor.[1]*
+
+Although the judgment was passed in favor of Dr. Thaler, there is yet to be an update on further developments in this case. This raises the question: should his patent be granted in the first place?
+
+Given this context, if a person can obtain a patent for an AI-generated invention, should AI-created artworks, like those from DALL-E, would also grant copyright to the user?
+
+The use of AI and its advancement is inevitable, and I believe there is a need for AI standardization in the field of intellectual property. As if AI attains a level of advancement where its functioning includes the same level of emotional intelligence as humans, it raises the question of whether AI can be regarded as a human equivalent. If so, do current laws in countries such as the US allow AI to be recognized as an inventor of a patent or at least grant patentability?
+
+## References
+
+[1] [https://artificialinventor.com/wp-content/uploads/2021/08/Thaler-v-Commissioner-of-Patents-2021-FCA-879.pdf](https://artificialinventor.com/wp-content/uploads/2021/08/Thaler-v-Commissioner-of-Patents-2021-FCA-879.pdf)
+
+[2] [https://www.iam-media.com/global-guide/innovation-invention-yearbook/2022/article/patenting-the-ai-pipeline-intellectual-property-ai-standardisation](https://www.iam-media.com/global-guide/innovation-invention-yearbook/2022/article/patenting-the-ai-pipeline-intellectual-property-ai-standardisation)
+
+[3] [https://www.ipstars.com/NewsAndAnalysis/The-latest-news-on-the-DABUS-patent-case/Index/7366](https://www.ipstars.com/NewsAndAnalysis/The-latest-news-on-the-DABUS-patent-case/Index/7366)
+
+[4] [https://hbr.org/2023/04/generative-ai-has-an-intellectual-property-problem](https://hbr.org/2023/04/generative-ai-has-an-intellectual-property-problem)
+
+[5] [https://www.bakermckenzie.com/-/media/files/people/newman-bradford/ipm--solving-the-dabus-problem-june-2021.pdf?la=en](https://www.bakermckenzie.com/-/media/files/people/newman-bradford/ipm--solving-the-dabus-problem-june-2021.pdf?la=en)
+
+[6] [https://www.lexology.com/library/detail.aspx?g=d0dd6884-a402-4c2a-8be7-cc4480a7e9d5](https://www.lexology.com/library/detail.aspx?g=d0dd6884-a402-4c2a-8be7-cc4480a7e9d5)
+
+[7] [https://www.reedsmith.com/en/perspectives/2022/08/sorry-dabus-ai-cannot-be-an-inventor-on-a-us-patent](https://www.reedsmith.com/en/perspectives/2022/08/sorry-dabus-ai-cannot-be-an-inventor-on-a-us-patent)
+
+[8] [https://artificialinventor.com/867-2/](https://artificialinventor.com/867-2/)
+
+[9] [https://www.pinsentmasons.com/out-law/news/australian-high-court-pulls-plug-on-landmark-dabus-ai-patent-application](https://www.pinsentmasons.com/out-law/news/australian-high-court-pulls-plug-on-landmark-dabus-ai-patent-application)
+

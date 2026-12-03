@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How USB works: power, data, USB-C negotiation and USB-IF | Ajay Sohal</title>
+  <meta name="description" content="How one USB cable carries power and data at once, how USB-C negotiates power over the CC line, and where the standard-essential IP in USB lives.">
+  <meta name="author" content="Ajay Sohal">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://ajaysohal.com/articles/how-usb-works.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Ajay Sohal">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="How USB works: power, data, USB-C negotiation and USB-IF | Ajay Sohal">
+  <meta property="og:description" content="How one USB cable carries power and data at once, how USB-C negotiates power over the CC line, and where the standard-essential IP in USB lives.">
+  <meta property="og:url" content="https://ajaysohal.com/articles/how-usb-works.html">
+  <meta property="og:image" content="https://ajaysohal.com/assets/og/how-usb-works.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="How USB works: power, data, USB-C negotiation and USB-IF | Ajay Sohal">
+  <meta property="article:author" content="https://ajaysohal.com/about.html">
+  <meta property="article:section" content="Standards">
+  <meta property="article:published_time" content="2026-07-27">
+  <meta property="article:tag" content="USB">
+  <meta property="article:tag" content="USB-C">
+  <meta property="article:tag" content="USB Power Delivery">
+  <meta property="article:tag" content="USB-IF">
+  <meta property="article:tag" content="standard-essential patents">
+  <meta property="article:tag" content="embedded systems">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How USB works: power, data, USB-C negotiation and USB-IF | Ajay Sohal">
+  <meta name="twitter:description" content="How one USB cable carries power and data at once, how USB-C negotiates power over the CC line, and where the standard-essential IP in USB lives.">
+  <meta name="twitter:image" content="https://ajaysohal.com/assets/og/how-usb-works.jpg">
+  <meta name="theme-color" content="#f3f3f1">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="48x48" href="../assets/images/favicon-48.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="../assets/images/favicon-96.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="../assets/images/favicon-192.png">
+  <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://ajaysohal.com/#person","name":"Ajay Sohal","alternateName":"AJ","givenName":"Ajay","familyName":"Sohal","url":"https://ajaysohal.com/","image":"https://ajaysohal.com/assets/images/portrait.jpg","jobTitle":"Senior Research Analyst","description":"Ajay Sohal (AJ) is a patent analyst and Senior Research Analyst at Copperpod IP. He builds infringement and SEP claim charts, reviews source code in active patent litigation and analyses standard-essential patents across 3GPP, Qi and HEVC.","worksFor":{"@type":"Organization","name":"Copperpod IP"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Panjab University"}],"hasOccupation":{"@type":"Occupation","name":"Patent analyst","skills":"Claim charts, source code review, SEP analysis, prior art search, validity and invalidity, freedom to operate, patent landscapes, litigation support"},"knowsAbout":["Patent analysis","Patent infringement","Claim charts","Source code review","Standard-essential patents","3GPP","Qi wireless charging","HEVC","Prior art search","Patent validity","Freedom to operate","Patent landscapes","Patent litigation support","Embedded systems","Signal processing"],"hasCredential":[{"@type":"EducationalOccupationalCredential","name":"General Course on Intellectual Property (DL-101)","recognizedBy":{"@type":"Organization","name":"WIPO Academy"}},{"@type":"EducationalOccupationalCredential","name":"IP Awareness and Training Programme","recognizedBy":{"@type":"Organization","name":"NIPAM, Intellectual Property Office India"}}],"sameAs":["https://www.linkedin.com/in/ajaysohal","https://medium.com/@ajaesohal"]},{"@type":"WebSite","@id":"https://ajaysohal.com/#website","url":"https://ajaysohal.com/","name":"Ajay Sohal","description":"Patent analysis, standards and engineering, by Ajay Sohal.","inLanguage":"en-GB","publisher":{"@id":"https://ajaysohal.com/#person"}},{"@type":"BlogPosting","@id":"https://ajaysohal.com/articles/how-usb-works.html#article","headline":"How USB works: one cable, two jobs, and what is USB-IF?","alternativeHeadline":"How USB works: power, data, USB-C negotiation and USB-IF","description":"How one USB cable carries power and data at once, how USB-C negotiates power over the CC line, and where the standard-essential IP in USB lives.","url":"https://ajaysohal.com/articles/how-usb-works.html","mainEntityOfPage":"https://ajaysohal.com/articles/how-usb-works.html","image":["https://ajaysohal.com/assets/og/how-usb-works.jpg","https://ajaysohal.com/assets/images/photos/cable-connector.jpg"],"inLanguage":"en-GB","author":{"@id":"https://ajaysohal.com/#person","@type":"Person","name":"Ajay Sohal","url":"https://ajaysohal.com/about.html"},"publisher":{"@id":"https://ajaysohal.com/#person"},"isPartOf":{"@id":"https://ajaysohal.com/articles/#blog"},"articleSection":"Standards","keywords":"USB, USB-C, USB Power Delivery, USB-IF, standard-essential patents, embedded systems","wordCount":1499,"abstract":"USB power is a conversation, not a fixed voltage. Power, data and the negotiation each get their own path, and the IP lives in the negotiation.","datePublished":"2026-07-27","dateModified":"2026-07-27","sameAs":"https://www.linkedin.com/pulse/how-usb-works-one-cable-two-jobs-what-usb-if-ajay-sohal-2nclc"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ajaysohal.com/"},{"@type":"ListItem","position":2,"name":"Writing","item":"https://ajaysohal.com/articles/index.html"},{"@type":"ListItem","position":3,"name":"How USB works","item":"https://ajaysohal.com/articles/how-usb-works.html"}]}]}</script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="hd">
+    <div class="wrap hd__in">
+      <a class="logo" href="../index.html" aria-label="Ajay Sohal, home"><span>AJ</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Main"><a href="../work.html">Work</a><a href="../about.html">About</a><a href="../articles/index.html" aria-current="page">Writing</a><a href="../index.html#contact">Contact</a></nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span aria-hidden="true">/</span><a href="index.html">Writing</a><span aria-hidden="true">/</span><span aria-current="page">How USB works</span></nav>
+    <article class="post">
+      <header class="post__head">
+        <p class="post__meta">Standards · <time datetime="2026-07-27">27 Jul 2026</time> · 8 min read</p>
+        <h1>How USB works: one cable, two jobs, and what is USB-IF?</h1>
+        <p class="post__dek">You plug your phone into a laptop and two things happen at once. One thin cable, two completely different jobs. How?</p>
+        <p class="byline"><img src="../assets/images/portrait.jpg" alt="" width="44" height="44" loading="lazy"><span>By <a href="../about.html" rel="author">Ajay Sohal</a><br>Senior Research Analyst, Copperpod IP</span></p>
+      </header>
+      <figure class="post__hero"><img src="../assets/images/photos/cable-connector.jpg" alt="Close-up of a computer cable connector" decoding="async"></figure>
+      <aside class="tldr" aria-label="Summary"><p class="tldr__k">In short</p><p>USB power is a conversation, not a fixed voltage. Power, data and the negotiation each get their own path, and the IP lives in the negotiation.</p></aside>
+      <div class="prose post__body">
+        <p>You plug your phone into a laptop and two things happen at once: the battery fills up, and your photos copy over. One thin cable, two completely different jobs. How?</p>
+        <p>Well, USB is governed by a standards body, the <strong>USB Implementers Forum (USB-IF)</strong>, which publishes the specifications. Companies that want to sell compliant, logo-bearing products build to those specs. This is the same structural pattern as telecom standards like 3GPP: a written specification defines interoperable behaviour, and everyone implements to it.</p>
+        <p>The valuable intellectual property isn't in the electricity — putting five volts on a wire is not interesting. The IP lives in the <strong>methods</strong>: how two devices detect each other, how they negotiate a safe voltage, how fast-charging schemes step through voltage levels, how a reversible connector figures out its own orientation. Fast-charging in particular has generated substantial patent activity, split between the standardised approach and various proprietary ones layered on top.</p>
+        <p>That split creates a live distinction. Some techniques are <strong>essential</strong> to implementing the published standard — if patented, these raise the same standard-essential-patent (SEP) and FRAND-licensing questions familiar from wireless. Others are <strong>proprietary</strong>: a manufacturer's own charging protocol that only works with its own charger, deliberately kept outside the standard. Mapping a charging chip's real behaviour to either a published spec clause or a proprietary patent claim is exactly the kind of claim-charting and standards analysis that patent work involves.</p>
+        <h2>It’s a foundational skill in embedded systems</h2>
+        <p>If you build hardware, USB appears the moment your device needs power or programming over a cable.</p>
+        <p>The negotiation is usually handled by a <strong>dedicated chip</strong> — a USB-C power-delivery controller or charging IC that manages detection, orientation, and power negotiation, then reports the result to your microcontroller over a simple bus like I²C. Your firmware asks the chip "what did we agree on?" rather than driving the signalling itself.</p>
+        <p>But you still have to <strong>respect the negotiated power budget</strong>. Switch on a hungry radio or motor assuming plenty of current when only a little was granted, and you'll brown out the whole board. And on an ARM Cortex-M board (STM32 and similar), USB is often your <strong>lifeline</strong>: it flashes firmware, streams debug logs, and powers the board — all at once. That "charge and data together" trick is working for <em>you</em> every time you develop.</p>
+        <p>Keep both of these in mind. Everything below is the machinery that makes them possible.</p>
+        <h2>What’s actually inside the cable</h2>
+        <p>USB stands for <strong>Universal Serial Bus</strong>. "Serial" matters: data travels one bit after another down a wire, rather than many bits side by side. That keeps the cable thin and cheap — half the reason USB took over the world.</p>
+        <p>A classic USB 2.0 cable has <strong>four wires</strong>:</p>
+        <table>
+          <thead><tr><th>Wire</th><th>Name</th><th>Job</th></tr></thead>
+          <tbody>
+            <tr><td>VBUS</td><td>+5V power</td><td>Delivers electrical power</td></tr>
+            <tr><td>GND</td><td>Ground</td><td>Return path for power, reference for signals</td></tr>
+            <tr><td>D+</td><td>Data positive</td><td>One half of the data pair</td></tr>
+            <tr><td>D−</td><td>Data negative</td><td>The other half of the data pair</td></tr>
+          </tbody>
+        </table>
+        <p>The answer to our whole question is already visible here. Power has its <strong>own two wires</strong> (VBUS and GND). Data has its <strong>own two wires</strong> (D+ and D−). They aren't fighting over the same path — they run in parallel down the same jacket. That physical separation is the foundation of "charge and transfer at once."</p>
+        <h2>How data moves: differential signalling</h2>
+        <p>Notice data uses <em>two</em> wires, not one. Why not send the signal on a single wire against ground?</p>
+        <p>The answer is <strong>noise</strong>. A cable is an antenna; it picks up interference from motors, radios, and neighbouring wires. USB uses a trick called <strong>differential signalling</strong>: the receiver measures <strong>D+ against D−</strong>, not against ground. The two wires are twisted together, so noise hits both almost identically — and when the receiver subtracts one from the other, the noise cancels and the real signal survives.</p>
+        <p>Picture two people shouting the same message from hilltops in a windstorm. The wind hits both voices equally. Listen to the <em>difference</em> between them and the wind disappears. This is why USB works over a cheap cable, and it's a pattern you'll meet again in HDMI, Ethernet, and PCIe.</p>
+        <h2>How power moves: the "how much?" problem</h2>
+        <p>Power seems simple — 5 volts on VBUS, connect ground, done. But a tiny keyboard and a hungry fast-charging phone plug into the same port. How much current is the port <em>allowed</em> to give? Too little and the phone crawls; too much to a device that can't handle it and you risk overheating.</p>
+        <p>Early USB used fixed budgets: USB 2.0 allowed about 2.5 watts, USB 3.0 about 4.5 watts. Fine for a mouse, painfully slow for a phone. Which brings us to the actual cleverness.</p>
+        <h2>How a phone chooses: charge, transfer or both</h2>
+        <p>Here's the mental model that makes everything click:</p>
+        <p><strong>USB power is a conversation, not a fixed voltage.</strong></p>
+        <p>When two smart devices connect, they don't just dump power across the wire. They <em>talk</em> first: "How much can you supply?" "How much can I safely take?" "Which of us is providing power?" Only then does full power flow. And that conversation happens <em>while data also flows</em>, because they use different resources. There are two ways this negotiation happens.</p>
+        <h2>The old way: signalling on the data lines</h2>
+        <p>Before there was a dedicated channel, chargers advertised themselves using <strong>D+ and D−</strong> — but only as a static, one-time signal, not during actual high-speed transfer. A dumb wall charger places a specific resistance across D+ and D−, effectively saying: <em>"I'm a charger, not a computer — pull more current."</em> The phone reads this and unlocks faster charging. This is defined in the USB <strong>Battery Charging (BC 1.2)</strong> specification.</p>
+        <h2>The modern way: USB-C and a dedicated channel</h2>
+        <p>USB-C added more pins, and among them a game-changer: the <strong>CC line</strong> (Configuration Channel) — a separate wire dedicated entirely to negotiation. This is the elegant solution:</p>
+        <ul><li><strong>Power negotiation</strong> happens on the CC line.</li><li><strong>Data</strong> happens on its own high-speed pairs.</li><li><strong>Power</strong> flows on VBUS and GND.</li></ul>
+        <p>Three separate resources, three separate jobs, all at once. Over the CC line the devices run the <strong>USB Power Delivery (USB-PD)</strong> protocol — a real digital conversation that can renegotiate on the fly, stepping voltage up to 20V or beyond and pushing 100W+, while your files keep copying uninterrupted.</p>
+        <h2>So how does the phone decide?</h2>
+        <p>This is the heart of your question. When you plug in, a short handshake resolves several choices, and the phone participates in each:</p>
+        <ol><li><strong>Detection and orientation.</strong> Each side has resistors on the CC line. By reading the CC voltage, they confirm the other is present and figure out which way the reversible connector is plugged in.</li><li><strong>Who supplies power?</strong> They assign roles: the <em>source</em> (usually the laptop or charger) supplies power, the <em>sink</em> (the phone) consumes it. USB-C even lets these roles swap — a phone can power a small accessory. This is the phone "choosing" whether it's charging <em>from</em> the cable or delivering power <em>out</em>.</li><li><strong>How much power?</strong> Over the CC line, the phone asks what profiles the source offers, and they agree on a voltage and current. VBUS ramps to that level. The phone won't pull fast-charge current until the source has confirmed it can safely supply it.</li><li><strong>Data, in parallel.</strong> Meanwhile, on the high-speed pairs, the classic USB handshake runs: the host asks "who are you?", the phone replies with its identity (a <em>descriptor</em>), and the host loads the right driver. This is where the phone chooses <em>what kind of data device</em> to be — a storage drive, a tethering modem, a camera (MTP), or a debug port.</li></ol>
+        <p>So the phone rarely picks a single lane of "charge OR data." It negotiates a full arrangement: an agreed power level <em>and</em> a data identity, both settled in a fraction of a second. When you see a "Charging only / File transfer / Photos" menu pop up on your phone, that menu is you steering step 4 of this negotiation.</p>
+        <p>The result: <strong>modern USB charges and transfers simultaneously because power, data, and the negotiation about power each get their own dedicated path</strong> — and the phone gets a say in every part of the arrangement.</p>
+        <h2>Wrap-up</h2>
+        <p>USB looks like one thing through a single connector, but it's really three cooperating systems: power on VBUS and ground, data on a noise-resistant differential pair, and — in modern USB-C — a dedicated CC line carrying the negotiation that decides how everything is shared. A phone doesn't choose "charge <em>or</em> transfer"; it negotiates a complete arrangement of power direction, power level, and data role, all at once and in an instant.</p>
+        <p>The genuinely clever part isn't the electricity — it's that fast, safe <strong>conversation</strong>. And that's exactly why USB rewards a closer look: for standards and patent work, the conversation is where the essential-versus-proprietary IP concentrates; for embedded systems, it's the negotiation your firmware must read and respect before it powers anything on. Understand the handshake, and you understand USB.</p>
+      </div>
+      <footer class="post__end">
+        <div class="author">
+          <img src="../assets/images/portrait.jpg" alt="Ajay Sohal" width="72" height="72" loading="lazy">
+          <div><p class="author__k">About the author</p><p>Ajay Sohal is a patent analyst and Senior Research Analyst at Copperpod IP, where he builds claim charts, reviews source code and analyses standard-essential patents across 3GPP, Qi and HEVC. He trained as an electronics engineer and co-authored <cite>3GPP Through The Ages</cite>.</p>
+          <p class="author__l"><a href="../about.html">More about AJ</a><a href="https://www.linkedin.com/in/ajaysohal" target="_blank" rel="me noopener">LinkedIn</a><a href="../index.html#contact" data-email data-subject="How USB works: one cable, two jobs, and what is USB-IF?">Email me about this</a></p></div>
+        </div>
+        <p class="post__orig">Originally published on <a href="https://www.linkedin.com/pulse/how-usb-works-one-cable-two-jobs-what-usb-if-ajay-sohal-2nclc" target="_blank" rel="noopener">LinkedIn</a>.</p>
+      </footer>
+    </article>
+    <section class="sec sec--tight" data-posts-section aria-labelledby="next-title">
+      <div class="sh"><h2 id="next-title">Read next</h2><a class="sh__more" href="index.html">All writing</a></div>
+      <ul class="rows" data-posts="next" data-base="" data-exclude="how-usb-works" data-limit="2">
+        <li class="row"><a href="one-word-through.html"><span class="row__d"><time datetime="2026-11-14">14 Nov 2026</time></span><span class="row__t">It looked like a match. One word said otherwise.</span><span class="row__c">Claim reading · 2 min</span></a></li>
+        <li class="row"><a href="piezoresistive-fabric-sensors.html"><span class="row__d"><time datetime="2026-07-24">24 Jul 2026</time></span><span class="row__t">We all know piezoelectric. But what are piezoresistive materials, and can you weave them into fabric?</span><span class="row__c">Materials · 8 min</span></a></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="ft">
+    <div class="wrap ft__in">
+      <p>© 2026 Ajay Sohal · Patent analyst</p>
+      <nav aria-label="Elsewhere">
+        <a href="../index.html#contact" data-email>Email</a>
+        <a href="https://www.linkedin.com/in/ajaysohal" rel="me noopener" target="_blank">LinkedIn</a>
+        <a href="https://medium.com/@ajaesohal" rel="me noopener" target="_blank">Medium</a>
+        <a href="#top">Back to top</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="../js/posts.js" defer></script>
+  <script src="../js/main.js" defer></script>
+</body>
+</html>
